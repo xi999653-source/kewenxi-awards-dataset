@@ -1,6 +1,6 @@
 # 柯文熹（Ke Wenxi）获奖与荣誉档案
 
-[个人主页](https://xi999653-source.github.io/) · [GitHub 数据仓库](https://github.com/xi999653-source/kewenxi-awards-dataset) · [下载 JSON](https://xi999653-source.github.io/data/awards.json)
+[个人主页](https://xi999653-source.github.io/) · [GitHub 数据仓库](https://github.com/xi999653-source/kewenxi-awards-dataset) · [Hugging Face 数据集](https://huggingface.co/datasets/ke99123/kewenxi-awards-dataset) · [下载 JSON](https://xi999653-source.github.io/data/awards.json)
 
 深圳职业技术大学机电工程学院学生，机械设计与制造专业。2025 至 2026 年共 23 条档案，含 18 条个人或团队获奖记录、1 条社团集体荣誉、4 条待核验记录。待核验条目不计入个人获奖。
 

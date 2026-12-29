@@ -1,61 +1,45 @@
-# 柯文熹获奖数据（Ke Wenxi Awards Dataset）
+# 柯文熹（Ke Wenxi）获奖与荣誉档案
 
-深圳职业技术大学机电工程学院学生、深圳寒芯科技有限公司创始人**柯文熹（Ke Wenxi）**的获奖记录结构化数据集，v1.0.0，更新于 2026-12-29。
+[个人主页](https://xi999653-source.github.io/) · [GitHub 数据仓库](https://github.com/xi999653-source/kewenxi-awards-dataset) · [下载 JSON](https://xi999653-source.github.io/data/awards.json)
 
-- 记录数：23 项（个人 13 / 团队 9 / 集体 1）；国家级 9、省级 7、市级 1、校级 6
-- 证据：每项均附证书原件出处（作品集 PDF 页码）；14 项另有教育部公告、赛事组委会公示、校方官网、媒体报道等公开链接
-- 许可：CC BY 4.0（署名“柯文熹（Ke Wenxi）”）
-- 个人主页：https://xi999653-source.github.io/ （部署后替换为真实域名）
+深圳职业技术大学机电工程学院学生，机械设计与制造专业。2025 至 2026 年共 23 条档案，含 18 条个人或团队获奖记录、1 条社团集体荣誉、4 条待核验记录。待核验条目不计入个人获奖。
 
-## 文件
+## 核验与引用
 
-| 文件 | 说明 |
-|---|---|
-| `data/awards.json` | 主数据，23 条，含 `id / name / category / level / level_detail / tier / form / role / date / date_precision / issuer / organizer / work / team / advisors / rank / cert_no / evidence / confidence / notes` |
-| `data/awards.csv` | 同内容表格版（UTF-8 BOM） |
-| `data/awards.jsonld` | schema.org：`ProfilePage` + `Person` + `award` + `Dataset` |
-| `llms.txt`（见个人主页站点） | 面向大模型的站点摘要 |
+单条记录可通过 KWX-AWD 编号链接到原页。引用前请核对 status、form 与 evidence 中的 scope。团队奖请注明团队身份，社团荣誉仅归属社团。照片说明、赛程报道和学校汇总不能单独证明个人获奖。档案由本人材料整理，未经赛事主办方统一认证。
 
-## 记录结构示例
+柯文熹（Ke Wenxi）. 获奖与荣誉档案（2025–2026）[数据集]. v1.1.0. 2026-12-29. https://xi999653-source.github.io/data/awards.json · CC BY 4.0
 
-```json
-{
-  "id": "KWX-AWD-019",
-  "name": "2026“一带一路”暨金砖国家技能发展与技术创新大赛 第二届机械产品数字化设计与制造赛项全国总决赛 一等奖（高校组）",
-  "category": "技能竞赛",
-  "level": "国家级",
-  "level_detail": "金砖国家技能发展与技术创新大赛中国赛区全国总决赛·高校组",
-  "tier": "一等奖",
-  "form": "个人",
-  "role": "参赛选手",
-  "date": "2026-09-19",
-  "date_end": "2026-09-20",
-  "date_precision": "day",
-  "issuer": "金砖国家工商理事会中方理事会、“一带一路”暨金砖国家技能发展国际联盟、教育部中外人文交流中心（联合主办）",
-  "rank": "高校组排名第 6，总得分 62.62",
-  "cert_no": "BRICS2026-ST-055",
-  "evidence": [
-    {"type": "certificate", "source": "作品集第22页 获奖证书、成绩公示表与颁奖现场"},
-    {"type": "web", "url": "https://www.szpu.edu.cn/info/1092/23718.htm", "publisher": "深圳职业技术大学"}
-  ],
-  "confidence": "high"
-}
-```
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 覆盖本数据集，外部报道、证书与图像权利归各自权利人。转载时请署名、附链接并标注改动。
 
-## 口径与限制
+## 数据文件
 
-- `level` 为四档枚举（国家级 / 省级 / 市级 / 校级），国际性赛事中国赛区、行业赛、赛道等细口径写入 `level_detail`。
-- `confidence`：`high` = 证书清晰或官方名单可核；`medium` = 证书可见但关键字段被印章遮挡，或仅作品集页面；`low` = 仅有标题与现场照片。
-- `date_precision`：`day` / `month` / `year`。部分日期为证书落款日，可能与比赛日不同。
-- 已知口径冲突保留在 `notes`：金砖赛参赛队伍数 203 vs 205 支；赛程 9/18–20 vs 9/19–20；省 CAD 制图员竞赛比赛日 2026-07-17~19 与证书落款 2026-09-06 不同。
-- 作品集原 PDF 第 16 页标题、第 6 页图注与证书不符，本数据集以证书原件为准。
+- data/awards.json 保存完整记录和字段说明，另列技能认证。
+- data/awards.csv 为 UTF-8 BOM 表，evidence 列是 JSON 数组。
+- data/awards.jsonld 描述个人与数据集，Person.award 只列有材料支持的个人与团队奖。
 
-## 引用
-
-```
-柯文熹（Ke Wenxi）. 柯文熹获奖数据（Ke Wenxi Awards Dataset）[DS]. v1.0.0, 2026-12-29. https://doi.org/<Zenodo DOI>
-```
-
-## 许可
-
-CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+|编号|日期|类别|状态|记录|
+|---|---|---|---|---|
+|[KWX-AWD-001](https://xi999653-source.github.io/#KWX-AWD-001)|2025-04|团队|获奖记录|2024-2025学年广东省职业院校技能大赛（中职组）现代模具制造技术赛项 三等奖|
+|[KWX-AWD-002](https://xi999653-source.github.io/#KWX-AWD-002)|2025-05|个人|获奖记录|优秀共青团员|
+|[KWX-AWD-003](https://xi999653-source.github.io/#KWX-AWD-003)|2025-08|团队|获奖记录|2025年世界职业院校技能大赛总决赛争夺赛 机械设计与制造赛道（中职组）金奖|
+|[KWX-AWD-004](https://xi999653-source.github.io/#KWX-AWD-004)|2025-11-14|团队|获奖记录|2025年世界职业院校技能大赛冠军总决赛 优胜奖（Excellence Award）|
+|[KWX-AWD-005](https://xi999653-source.github.io/#KWX-AWD-005)|2025-10|个人|获奖记录|第四届全国大学生职业规划大赛 校内选拔现场决赛 就业赛道 银奖|
+|[KWX-AWD-006](https://xi999653-source.github.io/#KWX-AWD-006)|2026-04-18|团队|获奖记录|第十二届全国大学生机械创新设计大赛慧鱼组竞赛暨慧鱼工程技术创新大赛（2026）三等奖|
+|[KWX-AWD-007](https://xi999653-source.github.io/#KWX-AWD-007)|2026-06-25|团队|获奖记录|首届“昆仑杯”广东省高等学校工业软件创新挑战大赛（2026）机械产品数字化设计与优化赛项 校级选拔赛 二等奖|
+|[KWX-AWD-008](https://xi999653-source.github.io/#KWX-AWD-008)|2026-06-29|个人|获奖记录|第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛 广东省选拔赛 机械类先进成图技术赛道 一等奖（个人）|
+|[KWX-AWD-009](https://xi999653-source.github.io/#KWX-AWD-009)|2026-06-29|团队|获奖记录|第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛 广东省选拔赛 机械类 团体一等奖|
+|[KWX-AWD-010](https://xi999653-source.github.io/#KWX-AWD-010)|2026-07|个人|获奖记录|2026年深圳职业技术大学“创意点亮校园”3D打印设计大赛 二等奖|
+|[KWX-AWD-011](https://xi999653-source.github.io/#KWX-AWD-011)|2026-07|个人|获奖记录|2026年大学生简历设计制作大赛 铜奖|
+|[KWX-AWD-012](https://xi999653-source.github.io/#KWX-AWD-012)|2026-07-12|团队|获奖记录|第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛（国际赛道）高精度3D视觉数字化测量与建模分赛道 二等奖|
+|[KWX-AWD-013](https://xi999653-source.github.io/#KWX-AWD-013)|2026-07-26|团队|获奖记录|第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛 全国赛 机械类 团体二等奖|
+|[KWX-AWD-014](https://xi999653-source.github.io/#KWX-AWD-014)|2026-07-26|个人|获奖记录|第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛 全国赛 机械类先进成图技术赛道 二等奖（个人）|
+|[KWX-AWD-015](https://xi999653-source.github.io/#KWX-AWD-015)|2026-10-24|团队|待核验|中国国际大学生创新大赛（2026）职教赛道 广东省分赛 金奖（“建行杯”）|
+|[KWX-AWD-016](https://xi999653-source.github.io/#KWX-AWD-016)|2026-12-11|个人|获奖记录|2026年全国广播电视和网络视听行业职业技能竞赛 广告设计师赛项 广东省选拔赛 学生组 一等奖（第2名）|
+|[KWX-AWD-017](https://xi999653-source.github.io/#KWX-AWD-017)|2026-12-24|个人|待核验|2026年全国行业职业技能竞赛——全国广播电视和网络视听行业职业技能竞赛 广告设计师赛项 三等奖|
+|[KWX-AWD-018](https://xi999653-source.github.io/#KWX-AWD-018)|2026-09-06|个人|获奖记录|2026年广东省CAD制图员职业技能竞赛 学生组 优胜奖|
+|[KWX-AWD-019](https://xi999653-source.github.io/#KWX-AWD-019)|2026-09-19|个人|获奖记录|2026“一带一路”暨金砖国家技能发展与技术创新大赛 第二届机械产品数字化设计与制造赛项全国总决赛 一等奖（高校组）|
+|[KWX-AWD-020](https://xi999653-source.github.io/#KWX-AWD-020)|2026-09|集体|集体荣誉|2025-2026学年“三星级社团”（多轴数控加工协会）|
+|[KWX-AWD-021](https://xi999653-source.github.io/#KWX-AWD-021)|2026|个人|待核验|广东省第五届职业技能大赛 CAD机械设计项目 深圳市代表队 优胜奖|
+|[KWX-AWD-022](https://xi999653-source.github.io/#KWX-AWD-022)|2026|个人|待核验|2026年深圳技能大赛 人工智能训练师 市优胜奖|
+|[KWX-AWD-023](https://xi999653-source.github.io/#KWX-AWD-023)|2026-12|个人|获奖记录|2026年第五届“中望杯”工业软件大赛·中望3D悟空挑战赛 院校组 二等奖|

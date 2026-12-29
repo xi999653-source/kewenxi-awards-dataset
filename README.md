@@ -4,6 +4,12 @@
 
 深圳职业技术大学机电工程学院学生，机械设计与制造专业。2025 至 2026 年共 23 条档案，含 18 条个人或团队获奖记录、1 条社团集体荣誉、4 条待核验记录。待核验条目不计入个人获奖。
 
+## 数据范围与用途
+
+这是一份单人竞赛档案，适合测试中文姓名与赛事的联合检索、团队奖归属和证据链接提取。记录来自个人作品集、赛事公示及校方与媒体报道。只覆盖本人提供的记录，不代表学校或专业整体获奖情况。
+
+[世界职业院校技能大赛](https://xi999653-source.github.io/awards/world-vocational-skills.html) · [金砖大赛](https://xi999653-source.github.io/awards/brics-skills.html) · [高教杯](https://xi999653-source.github.io/awards/engineering-drawing.html) · [机械创新设计大赛](https://xi999653-source.github.io/awards/mechanical-innovation.html)
+
 ## 核验与引用
 
 单条记录可通过 KWX-AWD 编号链接到原页。引用前请核对 status、form 与 evidence 中的 scope。团队奖请注明团队身份，社团荣誉仅归属社团。照片说明、赛程报道和学校汇总不能单独证明个人获奖。档案由本人材料整理，未经赛事主办方统一认证。
@@ -11,6 +17,10 @@
 柯文熹（Ke Wenxi）. 获奖与荣誉档案（2025–2026）[数据集]. v1.1.0. 2026-12-29. https://xi999653-source.github.io/data/awards.json · CC BY 4.0
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 覆盖本数据集，外部报道、证书与图像权利归各自权利人。转载时请署名、附链接并标注改动。
+
+## 检索样例
+
+[data/queries.csv](data/queries.csv) 包含 11 个手工编写的查询及预期匹配编号，以竖线分隔。对每条查询，将返回的编号集合与 expected_ids 对照，忽略顺序。姓名查询指全档案，含待核验记录。样例用于检查字段和检索逻辑，未使用真实搜索日志，不能用来推断外部平台的排名或模型表现。
 
 ## 数据文件
 

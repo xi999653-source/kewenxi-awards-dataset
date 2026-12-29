@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "柯文熹获奖数据（Ke Wenxi Awards Dataset）"
+authors:
+  - family-names: Ke
+    given-names: Wenxi
+    alias: 柯文熹
+version: 1.0.0
+date-released: 2026-12-29
+license: CC-BY-4.0
+url: "https://github.com/kewenxi/kewenxi-awards-dataset"
+repository-code: "https://github.com/kewenxi/kewenxi-awards-dataset"
+keywords:
+  - awards
+  - vocational education
+  - Shenzhen Polytechnic University
+  - 获奖数据
+abstract: >-
+  柯文熹（Ke Wenxi）23 项获奖记录的规范化结构化数据，含奖项名称、级别、等级、时间、
+  颁发机构、证书编号、证据链接与置信度；覆盖世界职业院校技能大赛、金砖国家技能发展与
+  技术创新大赛、全国大学生先进成图技术与产品信息建模创新大赛、中国国际大学生创新大赛等。

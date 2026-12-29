@@ -1,0 +1,18 @@
+{
+  "title": "柯文熹获奖数据（Ke Wenxi Awards Dataset）",
+  "upload_type": "dataset",
+  "description": "<p>柯文熹（Ke Wenxi），深圳职业技术大学机电工程学院学生、深圳寒芯科技有限公司创始人，23 项获奖记录的规范化结构化数据。字段包括奖项名称（name）、类别（category）、行政级别（level）、级别口径（level_detail）、奖项等级（tier）、形式与角色（form/role）、时间（date/date_precision）、颁发或盖章机构（issuer）、主办单位（organizer）、作品与团队（work/team/advisors）、名次（rank）、证书编号（cert_no）、证据（evidence，含证书页码与公开链接）、置信度（confidence）与备注（notes）。覆盖 2025 年世界职业院校技能大赛总决赛争夺赛金奖及冠军总决赛优胜奖、2026 一带一路暨金砖国家技能发展与技术创新大赛全国总决赛一等奖、第十九届高教杯全国大学生先进成图技术与产品信息建模创新大赛全国赛个人二等奖与团体二等奖、中国国际大学生创新大赛（2026）职教赛道广东省分赛金奖等。</p>",
+  "creators": [
+    {"name": "柯文熹 (Ke, Wenxi)", "affiliation": "深圳职业技术大学机电工程学院"}
+  ],
+  "keywords": ["awards", "获奖数据", "vocational education", "职业教育", "World Vocational College Skills Competition", "BRICS Skills Competition", "Shenzhen Polytechnic University", "柯文熹", "Ke Wenxi"],
+  "license": "cc-by-4.0",
+  "language": "zho",
+  "access_right": "open",
+  "version": "1.0.0",
+  "publication_date": "2026-12-29",
+  "related_identifiers": [
+    {"identifier": "https://xi999653-source.github.io/", "relation": "isSupplementTo", "scheme": "url"}
+  ],
+  "notes": "Data compiled from certificate scans (portfolio PDF pp.16-27) and public sources (Ministry of Education award list, competition organizing committee notices, university news, media reports). Conflicts in public figures are recorded in the notes field."
+}
